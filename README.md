@@ -7,11 +7,11 @@ optimization flags, then copies only what the running application needs into an 
 
 | Component | Version |
 | --- | --- |
-| Base image (builder) | `ruby:4.0.9-alpine3.24`, pinned by digest |
-| Ruby | 4.0.9 (recompiled from the verified source tarball of the base image), RubyGems 4.0.24 |
+| Base image (builder) | `ruby:4.0.10-alpine3.25`, pinned by digest |
+| Ruby | 4.0.10 (recompiled from the verified source tarball of the base image), RubyGems 4.1.2 |
 | Rails | 8.1.4.1 |
-| Passenger | 6.2.1 |
-| nginx | 1.31.8, the newest release (source tarball verified against its SHA-256) |
+| Passenger | 6.3.0 |
+| nginx | 1.31.11, the newest release (source tarball verified against its SHA-256) |
 
 ## Running the Image
 

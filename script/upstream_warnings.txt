@@ -8,14 +8,9 @@
 # extended regular expression that must match the end of the log line, and names the exact release of the gem (a
 # newer release has to be checked again) and the exact file, line and message.
 
-# kramdown 2.5.2, which rubocop-md loads (`rake rubocop`): a regular expression of its parser repeats a range.
-/kramdown-2\.5\.2/lib/kramdown/parser/base\.rb:60: warning: character class has duplicated range: /\[\\s\\p\{Z\}\]\+/$
-
-# yard 0.9.45 (`rake yard`, and rubocop-yard in `rake rubocop`): its Markdown helper repeats a range in a regular
-# expression, and YARD::Tags::TypesExplainer::Parser defines #create_type twice.
-/yard-0\.9\.45/lib/yard/templates/helpers/markup/hybrid_markdown\.rb:558: warning: character class has duplicated range$
-/gems/yard-0\.9\.45/lib/yard/tags/types_explainer\.rb:285: warning: method redefined; discarding old create_type$
-/gems/yard-0\.9\.45/lib/yard/tags/types_explainer\.rb:273: warning: previous definition of create_type was here$
+# yard 0.9.47 (rubocop-yard in `rake rubocop`): YARD::Tags::TypesExplainer::Parser defines #create_type twice.
+/gems/yard-0\.9\.47/lib/yard/tags/types_explainer\.rb:536: warning: method redefined; discarding old create_type$
+/gems/yard-0\.9\.47/lib/yard/tags/types_explainer\.rb:524: warning: previous definition of create_type was here$
 
 # tapioca 0.20.0 (`rake typecheck`) defines `exit` and `abort` twice in Tapioca::Runtime::Helpers: once in the module
 # body and again in the `T::Sig`-typed section below it.
@@ -26,6 +21,12 @@
 # releases that lack it; Thor 1.5.0 has it, so Ruby reports the redefinition.
 /gems/bundler-audit-0\.9\.3/[^ ]*/say_error\.rb:(16|28): warning: method redefined; discarding old say_error$
 /gems/thor-1\.5\.0/lib/thor/shell(/basic)?\.rb:(59|115): warning: previous definition of say_error was here$
+
+# github/codeql-action 4.39.6 (CodeQL): the CodeQL CLI prints the JSON of its autobuilder's configuration options to the
+# log, and the description of the deprecated `buildless` option (superseded by `--build-mode none`, which this
+# repository already uses) contains the word DEPRECATED. Only these two lines of the option's schema are skipped.
+"title" : "DEPRECATED - Whether to use buildless \(standalone\) extraction\.",$
+"description" : "DEPRECATED: Use `--build-mode none` instead\.\\nA value indicating.*",$
 
 # step-security/harden-runner (CI): `disable-sudo-and-containers` removes the docker-ce package, and dpkg notes
 # in the agent's log that a directory of the package was left in place. Only this exact message is skipped.
