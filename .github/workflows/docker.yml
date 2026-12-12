@@ -50,6 +50,7 @@ jobs:
             api.github.com:443
             auth.docker.io:443
             cache.ruby-lang.org:443
+            cdn.alpinelinux.org:443
             dl-cdn.alpinelinux.org:443
             files.pythonhosted.org:443
             ghcr.io:443
