@@ -22,6 +22,12 @@
 /gems/bundler-audit-0\.9\.3/[^ ]*/say_error\.rb:(16|28): warning: method redefined; discarding old say_error$
 /gems/thor-1\.5\.0/lib/thor/shell(/basic)?\.rb:(59|115): warning: previous definition of say_error was here$
 
+# github/codeql-action 4.39.6 (CodeQL): the CodeQL CLI prints the JSON of its autobuilder's configuration options to the
+# log, and the description of the deprecated `buildless` option (superseded by `--build-mode none`, which this
+# repository already uses) contains the word DEPRECATED. Only these two lines of the option's schema are skipped.
+"title" : "DEPRECATED - Whether to use buildless \(standalone\) extraction\.",$
+"description" : "DEPRECATED: Use `--build-mode none` instead\.\\nA value indicating, which type of extraction the autobuilder should perform\..*",$
+
 # step-security/harden-runner (CI): `disable-sudo-and-containers` removes the docker-ce package, and dpkg notes
 # in the agent's log that a directory of the package was left in place. Only this exact message is skipped.
 GMT:dpkg: warning: while removing docker-ce, directory '/usr/libexec/docker' not empty so not removed$
