@@ -3,19 +3,19 @@
 # ==========================================
 # Pinned by digest; Dependabot (docker) proposes updates and `rake outdated` fails when the tag has moved
 # or a newer Ruby/Alpine release exists (see script/outdated_holds.yml).
-FROM ruby:4.0.9-alpine3.24@sha256:8ad6909db16ad53b5dc90bb8cc157e5fdd89ba1172798316b95cfd2a61f14b1e AS builder
+FROM ruby:4.0.10-alpine3.25@sha256:294cab5dbc32381ed9d810b630ec09ab601c675247388f30d98d268677e17a8b AS builder
 
 # Every RUN below uses pipes; without pipefail a failing producer would go unnoticed.
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
 
 # The newest RubyGems, installed over the one Ruby ships with (checked by `rake outdated`).
-ARG RUBYGEMS_VERSION=4.0.24
+ARG RUBYGEMS_VERSION=4.1.2
 # Must match the passenger entry of rails_app/Gemfile.lock (checked by `rake outdated`).
-ARG PASSENGER_VERSION=6.2.1
+ARG PASSENGER_VERSION=6.3.0
 # The newest nginx release (mainline; checked by `rake outdated`). The SHA-256 is the one the FreeBSD ports tree
 # records for this tarball (www/nginx-devel/distinfo); Passenger itself only carries a checksum for 1.30.6.
-ARG NGINX_VERSION=1.31.8
-ARG NGINX_SHA256=0652b760b3b772d2ec17b47c2fc15d9a95e6fe35cd5b877eadc1a62d9bc75af1
+ARG NGINX_VERSION=1.31.11
+ARG NGINX_SHA256=70a9423c0adb82c6092ce2aed7b724c0fb5a50ca15749b1be36f5d76eb19915e
 # The unprivileged account nginx, Passenger and the application run as.
 ARG APP_UID=10001
 

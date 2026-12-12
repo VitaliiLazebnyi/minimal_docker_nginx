@@ -15,14 +15,14 @@
     "tag": "v8.30.1"
   },
   "grype": {
-    "digest": "sha256:6a36234da13f9faa327306ac0b3dab3405cfa2b4eb20c8f904125a8707863913",
+    "digest": "sha256:661583704a253c0448ed63998b5ea2cd9d5a76ee71eedc4aed439b8ce3e93a1c",
     "name": "anchore/grype",
-    "tag": "v0.121.2"
+    "tag": "v0.122.1"
   },
   "hadolint": {
-    "digest": "sha256:32dac94127fd60b7b7e3fbfc65e1383b9b5e25c9bfd7b8536de7a539fe68a12d",
+    "digest": "sha256:e34c5043282e5d76212d5aff8e0cf002fb9348d6ccf19bd487b4a4675a16ff6d",
     "name": "hadolint/hadolint",
-    "tag": "v2.15.1"
+    "tag": "v2.16.1"
   },
   "lychee": {
     "digest": "sha256:e2d19e57cf6ab037026f20b8e449a1f30d9d7f81eef4194763aab2eab20bd28d",
@@ -30,9 +30,9 @@
     "tag": "0.24.2"
   },
   "semgrep": {
-    "digest": "sha256:cc1b68266f267878b39739373ea9985b9a78e5d64497dd875c8de100b22695ed",
+    "digest": "sha256:2408c330d17e5454690bb878ecbe48161ca20dca131c763128f0dc4b01e27d40",
     "name": "semgrep/semgrep",
-    "tag": "1.184.0"
+    "tag": "1.189.0"
   },
   "structure-test": {
     "digest": "sha256:710da3ca8ed29a42423315592f74f02df4e3d2ba19f1df7257bd481ea75ba5aa",
@@ -40,8 +40,8 @@
     "tag": "1.22.1"
   },
   "trivy": {
-    "digest": "sha256:8f6bb947dbc528902e11f2f5be52f7b519f6a39d5d148f41166f2040499768fb",
+    "digest": "sha256:6c905f47039ccead7e05e9c452b9a880e02d5a410d7eb6b70fa71fd9f7f54a36",
     "name": "aquasec/trivy",
-    "tag": "0.76.2"
+    "tag": "0.77.0"
   }
 }

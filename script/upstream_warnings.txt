@@ -8,14 +8,9 @@
 # extended regular expression that must match the end of the log line, and names the exact release of the gem (a
 # newer release has to be checked again) and the exact file, line and message.
 
-# kramdown 2.5.2, which rubocop-md loads (`rake rubocop`): a regular expression of its parser repeats a range.
-/kramdown-2\.5\.2/lib/kramdown/parser/base\.rb:60: warning: character class has duplicated range: /\[\\s\\p\{Z\}\]\+/$
-
-# yard 0.9.45 (`rake yard`, and rubocop-yard in `rake rubocop`): its Markdown helper repeats a range in a regular
-# expression, and YARD::Tags::TypesExplainer::Parser defines #create_type twice.
-/yard-0\.9\.45/lib/yard/templates/helpers/markup/hybrid_markdown\.rb:558: warning: character class has duplicated range$
-/gems/yard-0\.9\.45/lib/yard/tags/types_explainer\.rb:285: warning: method redefined; discarding old create_type$
-/gems/yard-0\.9\.45/lib/yard/tags/types_explainer\.rb:273: warning: previous definition of create_type was here$
+# yard 0.9.47 (rubocop-yard in `rake rubocop`): YARD::Tags::TypesExplainer::Parser defines #create_type twice.
+/gems/yard-0\.9\.47/lib/yard/tags/types_explainer\.rb:536: warning: method redefined; discarding old create_type$
+/gems/yard-0\.9\.47/lib/yard/tags/types_explainer\.rb:524: warning: previous definition of create_type was here$
 
 # tapioca 0.20.0 (`rake typecheck`) defines `exit` and `abort` twice in Tapioca::Runtime::Helpers: once in the module
 # body and again in the `T::Sig`-typed section below it.

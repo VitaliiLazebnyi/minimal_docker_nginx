@@ -22,7 +22,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Harden the runner (egress allow-list)
-        uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a  # v2.22.4
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab  # v2.24.0
         with:
           allowed-endpoints: >-
             *.blob.core.windows.net:443
@@ -41,14 +41,14 @@ jobs:
       # only the installation of the bundle runs without those, every command of the repository has them.
       - env:
           RUBYOPT: -W:deprecated
-        uses: ruby/setup-ruby@b3aaceaef7e0ee231b499e7b5f49c03fc1d32199  # v1.338.0
+        uses: ruby/setup-ruby@d04e0ade5751d863a3a446549819cebffb0a6973  # v1.349.0
         with:
           bundler-cache: true
-          ruby-version: 3.3.13
+          ruby-version: 3.3.14
           rubygems: latest
           working-directory: rails_app
       - name: Check the Ruby version
-        run: script/check_ruby.sh 3.3.13
+        run: script/check_ruby.sh 3.3.14
       - name: script/check mutant
         run: script/check mutant
     timeout-minutes: 30
@@ -64,7 +64,7 @@ jobs:
     runs-on: ubuntu-26.04
     steps:
       - name: Harden the runner (egress allow-list)
-        uses: step-security/harden-runner@1d88384fd173af6ecb012dfd0264a306b711241a  # v2.22.4
+        uses: step-security/harden-runner@a0aec960f8e7f7f2a0335a089fb53d28a4bedeab  # v2.24.0
         with:
           allowed-endpoints: >-
             *.actions.githubusercontent.com:443
