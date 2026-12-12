@@ -26,7 +26,7 @@
 # log, and the description of the deprecated `buildless` option (superseded by `--build-mode none`, which this
 # repository already uses) contains the word DEPRECATED. Only these two lines of the option's schema are skipped.
 "title" : "DEPRECATED - Whether to use buildless \(standalone\) extraction\.",$
-"description" : "DEPRECATED: Use `--build-mode none` instead\.\\nA value indicating, which type of extraction the autobuilder should perform\..*",$
+"description" : "DEPRECATED: Use `--build-mode none` instead\.\\nA value indicating.*",$
 
 # step-security/harden-runner (CI): `disable-sudo-and-containers` removes the docker-ce package, and dpkg notes
 # in the agent's log that a directory of the package was left in place. Only this exact message is skipped.
