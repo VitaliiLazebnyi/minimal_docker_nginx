@@ -23,7 +23,7 @@ gem 'railties', '~> 8.1.4'
 # Runtime half of the Sorbet signatures (`extend T::Sig`, `sig { ... }`), checked on every call.
 gem 'sorbet-runtime', '~> 0.6'
 # The SQLite driver of Active Record (config/database.yml, DATABASE_URL in the image).
-gem 'sqlite3', '~> 2.10'
+gem 'sqlite3', '~> 2.11'
 
 group :development do
   # `bin/dev` (rails server) for local development; production is served by Passenger.
