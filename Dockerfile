@@ -3,7 +3,7 @@
 # ==========================================
 # Pinned by digest; Dependabot (docker) proposes updates and `rake outdated` fails when the tag has moved
 # or a newer Ruby/Alpine release exists (see script/outdated_holds.yml).
-FROM ruby:4.0.10-alpine3.25@sha256:28e16c8699fb5e9f955b94b3da2e866235e25e56652c66c0cd409625ed235278 AS builder
+FROM ruby:4.0.10-alpine3.25@sha256:2683bb75460193a2a7c3bb63189929587a224bcdeeb01247361350a588969208 AS builder
 
 # Every RUN below uses pipes; without pipefail a failing producer would go unnoticed.
 SHELL ["/bin/ash", "-eo", "pipefail", "-c"]
